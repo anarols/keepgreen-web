@@ -197,7 +197,6 @@ body .rvs{padding:80px 0}
 .rk-c button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:600 14px Montserrat,sans-serif;color:var(--ink);cursor:pointer;transition:all .2s}
 .rk-c button.on{background:var(--green);border-color:var(--green);color:#fff}
 .rk-l{list-style:none;margin:0;padding:18px;background:#fff;border-radius:24px;box-shadow:0 18px 44px rgba(20,40,20,.08);position:relative}
-.rk-l li{transition:transform .55s cubic-bezier(.2,.8,.2,1)}
 .rk-l a{display:grid;grid-template-columns:34px 64px 150px 1fr 120px 20px;align-items:center;gap:14px;padding:10px 12px;border-radius:14px;color:var(--ink)}
 .rk-l a:hover{background:var(--green-ll)}
 .rk-n{font-weight:800;font-size:18px;color:var(--ink-3);text-align:center}.rk-l li:first-child .rk-n{color:var(--green)}
@@ -581,12 +580,11 @@ var C={su:[-1,function(d){return d.su+' de 4'}],re:[-1,function(d){return d.re+'
 var L=document.getElementById('rkl'),items=[].slice.call(L.children);
 function by(k){for(var i=0;i<D.length;i++)if(D[i].k===k)return D[i]}
 function sort(c){var dir=C[c][0],vals=D.map(function(d){return d[c]}),mx=Math.max.apply(0,vals),mn=Math.min.apply(0,vals);
-var first=items.map(function(li){return li.getBoundingClientRect().top});
 var ord=items.slice().sort(function(a,b){var x=by(a.dataset.k)[c],y=by(b.dataset.k)[c];return dir*(x-y)||0});
 ord.forEach(function(li,i){L.appendChild(li);li.querySelector('.rk-n').textContent=i+1;var d=by(li.dataset.k);
 li.querySelector('.rk-v').textContent=C[c][1](d);
 var w=dir<0?d[c]/mx:mn/d[c];li.querySelector('.rk-b i').style.width=Math.round(w*100)+'%'});
-items.forEach(function(li,i){var dy=first[i]-li.getBoundingClientRect().top;li.style.transition='none';li.style.transform='translateY('+dy+'px)';void li.offsetWidth;li.style.transition='';li.style.transform=''})}
+}
 document.querySelectorAll('.rk-c button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.rk-c button').forEach(function(x){x.classList.toggle('on',x===b)});sort(b.dataset.c)})});
 sort('su');})();</script>
 <script>(function(){var MODE='d',COLS=null;
