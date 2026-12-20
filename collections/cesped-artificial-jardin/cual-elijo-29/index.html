@@ -18,14 +18,15 @@
 .cat-h{background:#fff;border-bottom:1px solid var(--line);padding:56px 0 72px}
 .cat-h .wrap{display:grid;grid-template-columns:1fr minmax(0,500px);gap:40px 72px;align-items:center}
 .cat-h h1{font-size:clamp(28px,2.73vw,40.5px);line-height:1.08;letter-spacing:-.02em}
-.cat-h .lead{margin-top:18px;max-width:44ch;font-size:14px;line-height:1.6;color:var(--ink-2)}
+.cat-h .lead{margin-top:18px;max-width:58ch;font-size:14px;line-height:1.6;color:var(--ink-2)}
 .ch-s{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;color:var(--ink-2)}
 .ch-s .stars{color:#f0a000;letter-spacing:1px}.ch-s b{color:var(--ink)}
 .ch-s:hover{color:var(--green)}
-.sp-n{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
-.sp-n a{font-size:13px;font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:#fff;transition:border-color .2s,color .2s}
-.sp-n a:hover{border-color:var(--green);color:var(--green)}
-.sp-n a[aria-current]{background:var(--green);border-color:var(--green);color:#fff}
+.ch-cta{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px;margin-top:30px}
+.ch-b{display:inline-flex;align-items:center;gap:12px;padding:13px 14px 13px 24px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font-weight:700;font-size:13px;transition:background .2s,color .2s}
+.ch-b i{font-style:normal;width:28px;height:28px;border-radius:50%;background:var(--green-l);color:var(--green);display:grid;place-items:center;font-size:13px;transition:transform .25s}
+.ch-b:hover{background:var(--ink);color:#fff}.ch-b:hover i{transform:translateX(3px)}
+.ch-b span{text-wrap:balance}
 .ch-v{border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:#2f4a22;box-shadow:0 20px 50px rgba(20,40,20,.12)}
 .ch-v video{width:100%;height:100%;object-fit:cover;display:block}
 
@@ -143,11 +144,8 @@ body .rvs{padding:80px 0}
   .cat-h .wrap{grid-template-columns:minmax(0,1fr);gap:18px}
   .ch-t{min-width:0}
   .cat-h .lead{margin-top:12px}
-  .sp-n{margin-top:22px;padding-top:18px}
+  .ch-cta{margin-top:22px}.ch-b{width:100%;justify-content:space-between}
   .ch-v{aspect-ratio:16/9;border-radius:16px}
-  .sp-n{flex-wrap:nowrap;overflow-x:auto;margin-left:-24px;margin-right:-24px;padding:18px 24px 2px;scrollbar-width:none}
-  .sp-n::-webkit-scrollbar{display:none}
-  .sp-n a{white-space:nowrap;flex:none}
   .cat-bar label span{display:none}.cat-bar select{max-width:210px}
   body .products-sec{padding-top:22px}
   .rt-r{grid-template-columns:1fr;gap:5px}
@@ -229,7 +227,12 @@ body .rvs{padding:80px 0}
 @media(max-width:900px){.rk{grid-template-columns:1fr}.rk-card{padding:4px 8px 8px}.rk-l a{grid-template-columns:22px 48px minmax(0,1fr) 84px;gap:8px}.rk-l li .rk-b{display:flex;gap:4px;justify-content:flex-end}#rkl li i.ds{width:16px;height:5px}.rk-v{display:none}.hd{padding:10px 8px 12px}}.cy{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%}
 .cy b{color:var(--ink);font-size:15px}
 .cy button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font:600 15px Montserrat,sans-serif;color:var(--ink);cursor:pointer;flex:none}
-.cy button:hover{border-color:var(--green)}</style>
+.cy button:hover{border-color:var(--green)}.sx-p{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.sx-p span{font-size:11px;font-weight:600;color:var(--ink-3);margin-right:4px}
+.sx-p a{font-size:11.5px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);background:#fff}
+.sx-p a:hover{border-color:var(--green);color:var(--green)}
+.sx-c{margin-top:28px}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://keepgreen.es/"}, {"@type": "ListItem", "position": 2, "name": "Césped artificial para jardín", "item": "https://keepgreen.es/collections/cesped-artificial-jardin"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Césped artificial para jardín", "numberOfItems": 6, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Césped artificial Cuco 35 mm", "url": "https://keepgreen.es/products/cuco-cesped-artificial-35-mm", "image": "https://alinarols.github.io/keepgreen-web/assets/cesped/cuco-3n.webp", "brand": {"@type": "Brand", "name": "Keepgreen"}, "offers": {"@type": "Offer", "price": "16.50", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://keepgreen.es/products/cuco-cesped-artificial-35-mm"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Césped artificial Jilguero 30 mm", "url": "https://keepgreen.es/products/jilguero-cesped-artificial-de-30-mm", "image": "https://alinarols.github.io/keepgreen-web/assets/cesped/jilguero-3n.webp", "brand": {"@type": "Brand", "name": "Keepgreen"}, "offers": {"@type": "Offer", "price": "6.20", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://keepgreen.es/products/jilguero-cesped-artificial-de-30-mm"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Césped artificial Kiwi 35 mm", "url": "https://keepgreen.es/products/kiwi-cesped-artificial-de-35-mm", "image": "https://alinarols.github.io/keepgreen-web/assets/cesped/kiwi-3n.webp", "brand": {"@type": "Brand", "name": "Keepgreen"}, "offers": {"@type": "Offer", "price": "13.50", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://keepgreen.es/products/kiwi-cesped-artificial-de-35-mm"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Césped artificial Albatros 40 mm", "url": "https://keepgreen.es/products/albatros-cesped-artificial-de-40-mm", "image": "https://alinarols.github.io/keepgreen-web/assets/cesped/albatros-3n.webp", "brand": {"@type": "Brand", "name": "Keepgreen"}, "offers": {"@type": "Offer", "price": "15.50", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://keepgreen.es/products/albatros-cesped-artificial-de-40-mm"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Césped artificial Flamenco 45 mm", "url": "https://keepgreen.es/products/flamenco-cesped-artificial-de-45-mm", "image": "https://alinarols.github.io/keepgreen-web/assets/cesped/flamenco-3n.webp", "brand": {"@type": "Brand", "name": "Keepgreen"}, "offers": {"@type": "Offer", "price": "23.50", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://keepgreen.es/products/flamenco-cesped-artificial-de-45-mm"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Césped artificial Ruiseñor 30 mm", "url": "https://keepgreen.es/products/ruisenor-cesped-artificial-de-30-mm", "image": "https://alinarols.github.io/keepgreen-web/assets/cesped/ruisenor-3n.webp", "brand": {"@type": "Brand", "name": "Keepgreen"}, "offers": {"@type": "Offer", "price": "10.10", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://keepgreen.es/products/ruisenor-cesped-artificial-de-30-mm"}}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta el césped artificial para jardín?", "acceptedAnswer": {"@type": "Answer", "text": "De 6,20 a 23,50 €/m² según el modelo, IVA incluido. Si lo instalamos nosotros, te pasamos el precio cerrado en 24 h."}}, {"@type": "Question", "name": "¿Qué altura de césped elijo para mi jardín?", "acceptedAnswer": {"@type": "Answer", "text": "Con 30 mm tiene aspecto de césped recién cortado; con 40 o 45 mm es más mullido y suave al pisar. Si dudas, pide la caja de muestras: llegan los seis modelos."}}, {"@type": "Question", "name": "¿Instaláis en mi zona?", "acceptedAnswer": {"@type": "Answer", "text": "Instalamos en Alicante, Almería, Barcelona, Castellón, Madrid, Málaga, Murcia, Sevilla, Valencia y Zaragoza. Al resto de España te lo enviamos."}}, {"@type": "Question", "name": "¿Puedo instalarlo yo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Sobre baldosa o cemento es muy sencillo; sobre tierra hay que preparar la base. Tienes una guía para cada superficie."}}, {"@type": "Question", "name": "¿Qué mantenimiento necesita?", "acceptedAnswer": {"@type": "Answer", "text": "Un cepillado de vez en cuando y retirar las hojas. No se riega, no se corta y no se abona."}}]}</script>
@@ -284,9 +287,9 @@ body .rvs{padding:80px 0}
 <section class="cat-h"><div class="wrap">
   <div class="ch-t">
     <h1>Césped artificial para jardín</h1>
-    <p class="lead">Verde y cuidado los 365 días del año, sin regar ni cortar. Seis modelos desde 6,20&nbsp;€/m².</p>
+    <p class="lead">Compra césped artificial para jardín desde 6,20&nbsp;€/m²: seis modelos de 30 a 45&nbsp;mm, verdes los 365 días del año sin regar ni cortar. Envío gratis desde 160&nbsp;€ y, si quieres, lo instalamos nosotros.</p>
     <a class="ch-s" href="https://www.trustedshops.es/evaluacion/info_X6455B2D2720A493C9B22A300F6565DEB.html"><span class="stars">★★★★★</span><b>4,63</b> · 122 opiniones en Trusted Shops</a>
-    <div class="sp-n" aria-label="Césped por espacio"><a aria-current="page" href="#">Jardín</a><a href="https://keepgreen.es/collections/cesped-artificial-terraza">Terraza</a><a href="https://keepgreen.es/collections/cesped-artificial-piscina">Piscina</a><a href="https://keepgreen.es/collections/cesped-artificial-balcon">Balcón</a><a href="https://keepgreen.es/collections/cesped-artificial-ninos">Niños</a><a href="https://keepgreen.es/collections/cesped-artificial-mascotas">Mascotas</a></div>
+    <div class="ch-cta"><a class="ch-b" href="https://alinarols.github.io/keepgreen-web/#instalacion"><span>Instalación de césped artificial en tu jardín</span><i>→</i></a></div>
   </div>
   <div class="ch-v"><video autoplay muted loop playsinline preload="metadata" poster="https://keepgreen.es/cdn/shop/files/preview_images/c294d51ab59a4196b4b55387b1dc5689.thumbnail.0000000000_630x.jpg?v=1759740462" aria-label="Primer plano del césped artificial Keepgreen"><source src="https://keepgreen.es/cdn/shop/videos/c/vp/c294d51ab59a4196b4b55387b1dc5689/c294d51ab59a4196b4b55387b1dc5689.HD-720p-4.5Mbps-58941540.mp4?v=0" type="video/mp4"></video></div>
 </div></section>
@@ -379,6 +382,7 @@ body .rvs{padding:80px 0}
     <a class="gk" href="https://keepgreen.es/collections/cesped-artificial-barato"><span class="gk-i"><img src="https://cdn.shopify.com/s/files/1/0962/6746/9138/collections/cesped_artificial_30_mm.webp?v=1763236839&width=600" alt="Jardín con césped artificial económico" loading="lazy"></span><span class="gk-t"><b>Césped artificial barato</b><i>→</i></span><small>Desde 6,20 €/m²</small></a>
     <a class="gk" href="https://keepgreen.es/collections/accesorios-cesped-artificial"><span class="gk-i"><img src="https://cdn.shopify.com/s/files/1/0962/6746/9138/collections/herramientas-accesorios-cesped-artificial.webp?v=1762863431&width=600" alt="Accesorios para instalar césped artificial" loading="lazy"></span><span class="gk-t"><b>Herramientas y accesorios</b><i>→</i></span><small>Cintas, mallas, colas y herramientas</small></a>
   </div>
+  <div class="sx-p sx-c"><span>Otros espacios</span><a href="https://keepgreen.es/collections/cesped-artificial-terraza">Terraza</a><a href="https://keepgreen.es/collections/cesped-artificial-piscina">Piscina</a><a href="https://keepgreen.es/collections/cesped-artificial-balcon">Balcón</a><a href="https://keepgreen.es/collections/cesped-artificial-ninos">Niños</a><a href="https://keepgreen.es/collections/cesped-artificial-mascotas">Mascotas</a></div>
 </div></section>
 
 <!-- MIGA DE PAN · discreta, antes del pie -->
